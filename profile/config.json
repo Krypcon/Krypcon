@@ -1,0 +1,121 @@
+{
+  "username": "Krypcon",
+  "name": "KRYPCON",
+  "role": "Engenharia de Software • Pentest • Cloud Security",
+  "location": "",
+  "avatarCrop": {
+    "left": 82,
+    "top": 82,
+    "width": 240,
+    "height": 240
+  },
+  "about": [
+    {
+      "message": "Engenharia de software e desenvolvimento de soluções",
+      "date": "atual"
+    },
+    {
+      "message": "Pentest • Kali Linux e segurança de aplicações",
+      "date": "atual"
+    },
+    {
+      "message": "Computação forense e investigação digital",
+      "date": "atual"
+    },
+    {
+      "message": "Cloud Security e Cloud Computing",
+      "date": "atual"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Kali Linux",
+      "icon": "siKalilinux"
+    },
+    {
+      "name": "Linux",
+      "icon": "siLinux"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "Go",
+      "icon": "siGo"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub"
+    },
+    {
+      "name": "NGINX",
+      "icon": "siNginx"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "Supabase",
+      "icon": "siSupabase"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Bash",
+      "icon": "siGnubash"
+    },
+    {
+      "name": "Cloud",
+      "icon": "cloud"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Mersinexe",
+      "url": "https://github.com/Krypcon/Mersinexe",
+      "description": "Arquivos de configuração do perfil GitHub.",
+      "language": "Config",
+      "color": "#70D98C",
+      "tags": [
+        "github-config",
+        "config"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/Krypcon",
+      "icon": "siGithub"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/krypcon/",
+      "icon": "siInstagram"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "header",
+    "w": 1280,
+    "h": 420,
+    "alt": "KRYPCON — Engenharia de Software, Pentest e Cloud Security"
+  },
+  {
+    "id": "about",
+    "w": 1280,
+    "h": 310,
+    "alt": "Sobre mim — log de áreas de atuação"
+  },
+  {
+    "id": "stack",
+    "w": 1280,
+    "h": 330,
+    "alt": "Stack de tecnologias"
+  },
+  {
+    "id": "stats",
+    "w": 630,
+    "h": 420,
+    "alt": "Estatísticas do GitHub"
+  },
+  {
+    "id": "languages",
+    "w": 630,
+    "h": 420,
+    "alt": "Distribuição das linguagens"
+  },
+  {
+    "id": "streak",
+    "w": 1280,
+    "h": 295,
+    "alt": "Calendário anual de contribuições e sequências"
+  },
+  {
+    "id": "projects",
+    "w": 1280,
+    "h": 78,
+    "alt": "Projetos em destaque"
+  },
+  {
+    "id": "project-1",
+    "w": 630,
+    "h": 201,
+    "alt": "Mersinexe — Arquivos de configuração do perfil GitHub.",
+    "url": "https://github.com/Krypcon/Mersinexe"
+  },
+  {
+    "id": "link-1",
+    "w": 310,
+    "h": 82,
+    "alt": "GitHub",
+    "url": "https://github.com/Krypcon"
+  },
+  {
+    "id": "link-2",
+    "w": 310,
+    "h": 82,
+    "alt": "Instagram",
+    "url": "https://www.instagram.com/krypcon/"
+  },
+  {
+    "id": "footer",
+    "w": 1280,
+    "h": 127,
+    "alt": "git push origin main — Everything up-to-date"
+  }
+]
